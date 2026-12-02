@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guide · Connections Scratchpad</title>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { min-height: 100vh; background: #000; color: #e5e5e5; font-family: 'Libre Franklin', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .bar { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; border-bottom: 1px solid #202024; }
+    .left { display: flex; align-items: center; gap: 10px; }
+    .chip { display: inline-flex; align-items: center; gap: 6px; border: 1px solid #2a2a2e; background: #151517; color: #a1a1aa; border-radius: 10px; padding: 8px 12px; font-size: 13px; text-decoration: none; }
+    .chip:hover { color: #e5e5e5; }
+    main { max-width: 680px; margin: 0 auto; padding: 56px 24px; }
+    h1 { font-size: 34px; color: #fff; }
+    .sub { font-size: 18px; color: #a1a1aa; margin-top: 10px; }
+    .body { margin-top: 28px; font-size: 15.5px; line-height: 1.7; color: #d4d4d8; }
+    h2 { font-size: 20px; color: #fff; margin-top: 36px; margin-bottom: 12px; }
+    p { margin-bottom: 12px; }
+    ul, ol { margin: 12px 0 12px 24px; }
+    li { margin: 6px 0; line-height: 1.6; }
+    .footer { margin-top: 36px; padding-top: 22px; border-top: 1px solid #202024; display: flex; flex-wrap: wrap; align-items: center; gap: 20px; font-size: 14px; }
+    .primary { background: #f4f4f5; color: #18181b; font-weight: 600; border-radius: 10px; padding: 10px 18px; text-decoration: none; }
+    .muted { color: #a1a1aa; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <div class="left">
+      <span style="font-size:17px;font-weight:600;color:#fff;">Connections Scratchpad</span>
+    </div>
+    <a class="chip" href="/">Open app ↗</a>
+  </div>
+  <main>
+    <h1>User Guide</h1>
+    <p class="sub">A scratchpad for the New York Times Connections game</p>
+
+    <div class="body">
+      <h2>What it does</h2>
+      <p>The NYT Connections game gives you 16 words and asks you to sort them into four groups of four. This app gives you a canvas where you can drag those tiles around freely, trying out different groupings before committing on the real game.</p>
+
+      <h2>Getting started</h2>
+      <ol>
+        <li>Open the app — it loads today's Connections puzzle automatically.</li>
+        <li>Drag tiles around the canvas to group words you think belong together.</li>
+        <li>Rearrange freely — there is no penalty for experimenting here.</li>
+      </ol>
+
+      <h2>Controls</h2>
+      <ul>
+        <li><strong>Drag a tile</strong> to move it anywhere on the canvas.</li>
+        <li><strong>Zoom in / out</strong> using the buttons in the bottom-right corner, or pinch on a trackpad.</li>
+        <li><strong>Reset layout</strong> with the refresh button to return tiles to their starting positions.</li>
+        <li><strong>Pan</strong> by dragging the background.</li>
+      </ul>
+
+      <h2>Tips</h2>
+      <ul>
+        <li>Group tiles spatially — cluster your four candidates in a corner, then see if the remaining tiles still make sense.</li>
+        <li>Use the open space to park "maybe" tiles away from your committed groups.</li>
+        <li>When you are confident in your groupings, go back to the NYT game and enter your answers.</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <a class="primary" href="/">Open the app ↗</a>
+      <a class="muted" href="/about.html">About</a>
+    </div>
+  </main>
+</body>
+</html>

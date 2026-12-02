@@ -1,12 +1,8 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Connections Scratchpad
 
-# Run and deploy your AI Studio app
+**Live app:** [connections-scratchpad.johndimm.org](https://connections-scratchpad.johndimm.org/)
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1fDDXeF01_YLqv5PzWzWcIAjmntrls3J1
+A scratchpad for the New York Times Connections game. Drag tiles around a canvas to try out different groupings before committing on the real game.
 
 ## Run Locally
 

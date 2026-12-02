@@ -245,9 +245,8 @@ const App: React.FC = () => {
         </DndContext>
       </div>
 
-      <div className="absolute bottom-3 left-3 z-20 pointer-events-auto">
-        <a href="https://www.johndimm.org" title="All apps — John Dimm" aria-label="All apps"
-           className="inline-flex items-center justify-center w-[34px] h-[34px] rounded-[9px] border border-stone-300 bg-white/90 text-stone-700 text-[15px] no-underline shadow-sm hover:bg-stone-50">🏠</a>
+      <div className="absolute bottom-1 inset-x-0 z-20 text-center text-[11px] text-stone-400">
+        <a href="https://johndimm.org" className="no-underline text-stone-400 hover:text-stone-600">© 2027 John Dimm</a>
       </div>
 
       <div className="absolute bottom-6 right-6 flex flex-col gap-2 z-20 pointer-events-auto">
